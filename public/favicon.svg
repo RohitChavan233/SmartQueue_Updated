@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4f46e5"/>
+      <stop offset="50%" style="stop-color:#7c3aed"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.3)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <!-- Background rounded square -->
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <rect width="64" height="64" rx="16" fill="url(#shine)"/>
+  
+  <!-- Queue people icons - 3 stylized people in a line -->
+  <!-- Person 1 (front, largest) -->
+  <circle cx="20" cy="20" r="5" fill="white" opacity="1"/>
+  <rect x="15" y="27" width="10" height="14" rx="4" fill="white" opacity="1"/>
+  
+  <!-- Person 2 (middle) -->
+  <circle cx="33" cy="22" r="4" fill="white" opacity="0.75"/>
+  <rect x="29" y="28" width="8" height="12" rx="3" fill="white" opacity="0.75"/>
+  
+  <!-- Person 3 (back, smallest) -->
+  <circle cx="44" cy="24" r="3.5" fill="white" opacity="0.5"/>
+  <rect x="40.5" y="29" width="7" height="10" rx="3" fill="white" opacity="0.5"/>
+  
+  <!-- Arrow / flow indicator -->
+  <path d="M16 48 L44 48 L40 44 M44 48 L40 52" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9"/>
+</svg>
